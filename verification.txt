@@ -1,0 +1,5 @@
+Shadow, decomposition, joint mismatch and period checks passed.
+family  j_target  q  Kerr_spin  residuals in %: Ravg, ISCO, Psi(.03), Psi(.05)
+B 0.9 0.24 0.97 [0.42225 0.37003 0.25316 0.45833]
+KN 0.5 0.28 0.57 [0.98526 4.84147 0.21462 0.38263]
+KN 0.7 0.28 0.76 [0.95324 4.74831 0.17645 0.30973]
